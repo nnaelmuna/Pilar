@@ -1,0 +1,24 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": [
+          "import",
+          "theme",
+          "custom-variant",
+          "utility",
+          "apply",
+          "layer",
+          "source",
+          "reference"
+        ]
+      }
+    ],
+    "import-notation": "string",
+    "declaration-no-important": true,
+    "max-nesting-depth": 3,
+    "selector-max-compound-selectors": 3
+  }
+}

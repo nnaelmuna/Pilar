@@ -1,0 +1,17 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "project": ["src/**/*.{ts,tsx}"],
+  "ignoreDependencies": [
+    "@hookform/resolvers",
+    "@react-three/drei",
+    "@react-three/fiber",
+    "@types/three",
+    "framer-motion",
+    "react-hook-form",
+    "recharts",
+    "three",
+    "zod",
+    "prettier",
+    "tailwindcss"
+  ]
+}
