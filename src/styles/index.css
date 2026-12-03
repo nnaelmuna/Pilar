@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--pilar-bg);
+  --color-foreground: var(--pilar-fg);
+  --color-surface: var(--pilar-surface);
+  --color-border: var(--pilar-border);
+  --color-primary: var(--pilar-primary);
+  --color-primary-foreground: var(--pilar-primary-fg);
+  --color-secondary: var(--pilar-secondary);
+  --color-muted: var(--pilar-muted);
+  --color-accent: var(--pilar-accent);
+}
+
+:root {
+  --pilar-bg: #070b19;
+  --pilar-fg: #f1f5f9;
+  --pilar-surface: #0f172a;
+  --pilar-border: #1e293b;
+  --pilar-primary: #38bdf8;
+  --pilar-primary-fg: #020617;
+  --pilar-secondary: #818cf8;
+  --pilar-muted: #94a3b8;
+  --pilar-accent: #34d399;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: var(--pilar-bg);
+    color: var(--pilar-fg);
+    font-family:
+      Inter,
+      system-ui,
+      -apple-system,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto;
+    transition-duration: 0.01ms;
+    animation-duration: 0.01ms;
+  }
+}
